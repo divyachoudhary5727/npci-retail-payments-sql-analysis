@@ -1,0 +1,812 @@
+﻿sr_no,system_name,parent_sr_no,level,txn_class,period_label,period_type,fiscal_year,quarter,month_start,volume_mn,value_bn
+1,NFS - National Financial Switch,,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,1013.772972,4239.737233
+1,NFS - National Financial Switch,,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,1000.45151,4063.901403
+1,NFS - National Financial Switch,,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,1015.517594,4202.804709
+1,NFS - National Financial Switch,,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,988.443205,4117.746292
+1,NFS - National Financial Switch,,system,Financial,F.Y-2022-23,Year,FY2022-23,,,4018.185281,16624.18964
+1,NFS - National Financial Switch,,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,998.149047,4257.621579
+1,NFS - National Financial Switch,,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,976.72966,4033.830614
+1,NFS - National Financial Switch,,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,985.759856,4168.783237
+1,NFS - National Financial Switch,,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,948.421058,4057.458564
+1,NFS - National Financial Switch,,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,924.526982,4029.910139
+1,NFS - National Financial Switch,,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,897.519953,3809.531659
+1,NFS - National Financial Switch,,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,903.171538,3958.733734
+1,NFS - National Financial Switch,,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,852.43,3820.92
+1,NFS - National Financial Switch,,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,804.835128,3641.815599
+1,NFS - National Financial Switch,,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,793.194452,3520.594486
+1,NFS - National Financial Switch,,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,799.725028,3653.187382
+1,NFS - National Financial Switch,,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,779.03,3652.92
+1,NFS - National Financial Switch,,system,Financial,Apr-26,Month,,,01-04-2026,250.74,1192.34
+1,NFS - National Financial Switch,,system,Financial,May-26,Month,,,01-05-2026,257.84,1208.58
+1,NFS - National Financial Switch,,system,Financial,Jun-26,Month,,,01-06-2026,246.624956,1127.487492
+1,NFS - National Financial Switch,,system,Financial,Jul-26,Month,,,01-07-2026,248.79,1126.68
+1,NFS - National Financial Switch,,system,Financial,Aug-26,Month,,,01-08-2026,259.67,1162.45
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,1013.194083,4233.880656
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,999.79525,4057.696968
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,1014.716752,4195.277034
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,987.380063,4108.43295
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,4015.086148,16595.28761
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,996.995667,4247.492945
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,975.460207,4023.037268
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,984.38525,4156.693693
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,947.015229,4044.760875
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,923.02043,4016.761614
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,895.966505,3795.897977
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,901.597363,3944.105241
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,850.71,3805.51
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,803.150913,3625.929087
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,791.348517,3505.867179
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,797.894925,3640.462796
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,777.57,3641.06
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,Apr-26,Month,,,01-04-2026,250.36,1188.8
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,May-26,Month,,,01-05-2026,257.46,1205.19
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,Jun-26,Month,,,01-06-2026,246.229058,1124.182163
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,Jul-26,Month,,,01-07-2026,248.38,1123.33
+1.1,NFS - ATM Cash Withdrawal *,1,sub,Financial,Aug-26,Month,,,01-08-2026,259.25,1159.07
+1.1.a,ATM,1.1,sub2,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,965.583013,4057.281658
+1.1.a,ATM,1.1,sub2,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,952.909465,3892.0861
+1.1.a,ATM,1.1,sub2,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,968.193496,4025.487173
+1.1.a,ATM,1.1,sub2,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,943.281486,3942.454156
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2022-23,Year,FY2022-23,,,3829.96746,15917.30909
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,950.71896,4072.218254
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,930.425103,3862.889547
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,939.116627,3989.796972
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,904.297644,3881.435562
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,886.84355,3886.092408
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,861.665272,3681.711944
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,868.18828,3829.415191
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,820.56,3698.65
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,773.712476,3520.443483
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,762.587166,3407.6769
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,769.88247,3541.378186
+1.1.a,ATM,1.1,sub2,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,751.78,3543.83
+1.1.a,ATM,1.1,sub2,Financial,Apr-26,Month,,,01-04-2026,241.88,1156.05
+1.1.a,ATM,1.1,sub2,Financial,May-26,Month,,,01-05-2026,248.72,1171.59
+1.1.a,ATM,1.1,sub2,Financial,Jun-26,Month,,,01-06-2026,238.178214,1094.502584
+1.1.a,ATM,1.1,sub2,Financial,Jul-26,Month,,,01-07-2026,240.36,1094.05
+1.1.a,ATM,1.1,sub2,Financial,Aug-26,Month,,,01-08-2026,251.09,1129.72
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,47.61107,176.598998
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,46.885785,165.610868
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,46.523256,169.789861
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,44.098577,165.978794
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2022-23,Year,FY2022-23,,,185.118688,677.978521
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,46.276707,175.274691
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,45.035104,160.147722
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,45.268623,166.896721
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,42.717585,163.325313
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,36.17688,130.669206
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,34.301233,114.196034
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,33.409083,114.69005
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,30.15,106.86
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,29.438437,105.485604
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,28.761351,98.190279
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,28.012455,99.08461
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,25.79,97.23
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,Apr-26,Month,,,01-04-2026,8.48,32.75
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,May-26,Month,,,01-05-2026,8.74,33.6
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,Jun-26,Month,,,01-06-2026,8.050844,29.67958
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,Jul-26,Month,,,01-07-2026,8.02,29.28
+1.1.b,Micro-ATM (card+PIN),1.1,sub2,Financial,Aug-26,Month,,,01-08-2026,8.16,29.35
+1.2,NFS - Cash deposit transactions,1,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0.578889,5.856577
+1.2,NFS - Cash deposit transactions,1,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0.65626,6.204435
+1.2,NFS - Cash deposit transactions,1,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0.800842,7.527675
+1.2,NFS - Cash deposit transactions,1,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,1.063142,9.313341
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,3.099133,28.902028
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,1.15338,10.128634
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,1.269453,10.793346
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,1.374606,12.089544
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,1.405829,12.697689
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,1.506552,13.148524
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,1.553448,13.633682
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,1.574175,14.628493
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,1.72,15.41
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,1.684215,15.886513
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,1.845935,14.727307
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,1.830103,12.724586
+1.2,NFS - Cash deposit transactions,1,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,1.46,11.86
+1.2,NFS - Cash deposit transactions,1,sub,Financial,Apr-26,Month,,,01-04-2026,0.38,3.54
+1.2,NFS - Cash deposit transactions,1,sub,Financial,May-26,Month,,,01-05-2026,0.38,3.39
+1.2,NFS - Cash deposit transactions,1,sub,Financial,Jun-26,Month,,,01-06-2026,0.395898,3.305328
+1.2,NFS - Cash deposit transactions,1,sub,Financial,Jul-26,Month,,,01-07-2026,0.41,3.35
+1.2,NFS - Cash deposit transactions,1,sub,Financial,Aug-26,Month,,,01-08-2026,0.42,3.38
+1.2.a,ATM,1.2,sub2,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0.578889,5.856577
+1.2.a,ATM,1.2,sub2,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0.65626,6.204435
+1.2.a,ATM,1.2,sub2,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0.800842,7.527675
+1.2.a,ATM,1.2,sub2,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,1.063142,9.313341
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2022-23,Year,FY2022-23,,,3.099133,28.902028
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,1.15338,10.128634
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,1.269453,10.793346
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,1.374606,12.089544
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,1.405829,12.697689
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,1.506552,13.148524
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,1.553448,13.633682
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,1.574175,14.628493
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,1.72,15.41
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,1.684215,15.886513
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,1.845935,14.727307
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,1.830103,12.724586
+1.2.a,ATM,1.2,sub2,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,1.46,11.86
+1.2.a,ATM,1.2,sub2,Financial,Apr-26,Month,,,01-04-2026,0.38,3.54
+1.2.a,ATM,1.2,sub2,Financial,May-26,Month,,,01-05-2026,0.38,3.39
+1.2.a,ATM,1.2,sub2,Financial,Jun-26,Month,,,01-06-2026,0.395898,3.305328
+1.2.a,ATM,1.2,sub2,Financial,Jul-26,Month,,,01-07-2026,0.41,3.35
+1.2.a,ATM,1.2,sub2,Financial,Aug-26,Month,,,01-08-2026,0.42,3.38
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2022-23,Year,FY2022-23,,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,0,0
+1.2.b,Micro-ATM (card+PIN),1.2,sub2,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,0,0
+2,NACH- National Automated Clearing House,,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,1228.712854,6715.883838
+2,NACH- National Automated Clearing House,,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,1233.523492,7053.527497
+2,NACH- National Automated Clearing House,,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,1191.45355,8135.776399
+2,NACH- National Automated Clearing House,,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,1405.742336,8787.992099
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2022-23,Year,FY2022-23,,,5059.432232,30693.17983
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,1214.139028,7992.754221
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,1499.131393,8345.376905
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,1464.644623,9284.441794
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,1675.740021,10321.81244
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,1568.815412,9814.279671
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,1714.000065,10294.55223
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,1812.369598,11720.1188
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,1871.371226,12406.87602
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,1717.026209,12063.19562
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,1958.899451,11856.80313
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,1865.257739,13816.51771
+2,NACH- National Automated Clearing House,,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,1822.754293,14546.09493
+2,NACH- National Automated Clearing House,,system,Financial,Apr-26,Month,,,01-04-2026,528.657497,4528.350757
+2,NACH- National Automated Clearing House,,system,Financial,May-26,Month,,,01-05-2026,468.607471,4626.120323
+2,NACH- National Automated Clearing House,,system,Financial,Jun-26,Month,,,01-06-2026,625.694103,4921.648638
+2,NACH- National Automated Clearing House,,system,Financial,Jul-26,Month,,,01-07-2026,579.728629,4928.679769
+2,NACH- National Automated Clearing House,,system,Financial,Aug-26,Month,,,01-08-2026,631.657121,5285.340456
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,460.980374,751.42469
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,359.282137,349.795978
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,406.703509,555.918343
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,556.431004,818.241753
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,1783.397024,2475.380764
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,478.113599,769.420572
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,645.578626,834.051098
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,654.732583,943.152727
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,809.90641,1358.916882
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,776.021874,1181.335893
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,760.704669,994.378287
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,872.42624,1602.460713
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,887.290085,1762.175223
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,823.863262,1567.976525
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,906.497779,1502.513437
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,847.872431,1940.596382
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,807.187469,2159.322623
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,Apr-26,Month,,,01-04-2026,237.204371,446.252247
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,May-26,Month,,,01-05-2026,204.836701,621.361001
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,Jun-26,Month,,,01-06-2026,315.163749,626.531345
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,Jul-26,Month,,,01-07-2026,266.742058,542.363758
+2.1,APBS Credit (Disbursement based on UIDAI No.),2,sub,Financial,Aug-26,Month,,,01-08-2026,288.471203,502.053812
+2.2,ACH Debit,2,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,306.295395,2867.139169
+2.2,ACH Debit,2,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,327.852331,3072.421619
+2.2,ACH Debit,2,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,350.267541,3313.469967
+2.2,ACH Debit,2,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,365.849646,3549.156761
+2.2,ACH Debit,2,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,1350.264913,12802.18752
+2.2,ACH Debit,2,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,382.821623,3730.199179
+2.2,ACH Debit,2,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,407.30741,4028.640798
+2.2,ACH Debit,2,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,412.844386,4319.240923
+2.2,ACH Debit,2,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,390.479346,4449.101206
+2.2,ACH Debit,2,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,457.819124,4952.844552
+2.2,ACH Debit,2,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,486.089567,5313.453615
+2.2,ACH Debit,2,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,518.146394,5712.073525
+2.2,ACH Debit,2,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,514.171778,6014.898511
+2.2,ACH Debit,2,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,516.136366,6132.713513
+2.2,ACH Debit,2,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,530.426363,6532.97158
+2.2,ACH Debit,2,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,550.611799,6904.428126
+2.2,ACH Debit,2,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,564.243373,7304.489583
+2.2,ACH Debit,2,sub,Financial,Apr-26,Month,,,01-04-2026,188.327758,2406.86986
+2.2,ACH Debit,2,sub,Financial,May-26,Month,,,01-05-2026,189.722169,2458.49128
+2.2,ACH Debit,2,sub,Financial,Jun-26,Month,,,01-06-2026,191.295707,2590.761284
+2.2,ACH Debit,2,sub,Financial,Jul-26,Month,,,01-07-2026,193.317321,2613.808144
+2.2,ACH Debit,2,sub,Financial,Aug-26,Month,,,01-08-2026,193.623591,2595.59561
+2.3,ACH Credit,2,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,461.437085,3097.319978
+2.3,ACH Credit,2,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,546.389024,3631.3099
+2.3,ACH Credit,2,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,434.4825,4266.388089
+2.3,ACH Credit,2,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,483.461686,4420.593585
+2.3,ACH Credit,2,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,1925.770295,15415.61155
+2.3,ACH Credit,2,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,353.203806,3493.13447
+2.3,ACH Credit,2,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,446.245357,3482.685008
+2.3,ACH Credit,2,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,397.067654,4022.048144
+2.3,ACH Credit,2,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,475.362895,4513.792998
+2.3,ACH Credit,2,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,334.974414,3680.099225
+2.3,ACH Credit,2,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,467.205829,3986.720324
+2.3,ACH Credit,2,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,421.796964,4405.594563
+2.3,ACH Credit,2,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,469.909363,4629.802286
+2.3,ACH Credit,2,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,377.036581,4362.505585
+2.3,ACH Credit,2,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,533.310795,4606.657256
+2.3,ACH Credit,2,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,466.773509,4971.493205
+2.3,ACH Credit,2,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,451.323451,5082.282723
+2.3,ACH Credit,2,sub,Financial,Apr-26,Month,,,01-04-2026,103.125368,1675.228649
+2.3,ACH Credit,2,sub,Financial,May-26,Month,,,01-05-2026,74.048601,1546.268041
+2.3,ACH Credit,2,sub,Financial,Jun-26,Month,,,01-06-2026,119.234647,1704.356009
+2.3,ACH Credit,2,sub,Financial,Jul-26,Month,,,01-07-2026,119.66925,1772.507867
+2.3,ACH Credit,2,sub,Financial,Aug-26,Month,,,01-08-2026,149.562327,2187.691035
+2.4,NACH Credit,2,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0,0
+2.4,NACH Credit,2,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0,0
+2.4,NACH Credit,2,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0,0
+2.4,NACH Credit,2,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,0,0
+2.4,NACH Credit,2,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,0,0
+2.4,NACH Credit,2,sub,Financial,Apr-26,Month,,,01-04-2026,0,0
+2.5,NACH Debit,2,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0,0
+2.5,NACH Debit,2,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0,0
+2.5,NACH Debit,2,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0,0
+2.5,NACH Debit,2,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,0,0
+2.5,NACH Debit,2,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,0,0
+2.5,NACH Debit,2,sub,Financial,Apr-26,Month,,,01-04-2026,0,0
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,178.238833,18554.3119
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,176.152425,17179.75754
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,176.365409,17561.94477
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,176.948041,18374.3816
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2022-23,Year,FY2022-23,,,707.704708,71670.39581
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,166.68179,18467.68343
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,165.92,17556.53
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,163.266723,17362.91708
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,167.438501,18750.28347
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,153.458268,18331.8106
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,152.438696,17229.19628
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,152.603435,17497.84891
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,151.036135,18074.63171
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,142.41107,17914.93935
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,140.548097,17179.94837
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,137.712486,17651.57752
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,138.109537,18729.21493
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,Apr-26,Month,,,01-04-2026,45.429866,6931.89627
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,May-26,Month,,,01-05-2026,41.939408,5968.352981
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,Jun-26,Month,,,01-06-2026,42.552576,6078.433797
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,Jul-26,Month,,,01-07-2026,44.678399,6438.726034
+3,CTS Cheque Clearing (Processed Volume),,system,Financial,Aug-26,Month,,,01-08-2026,41.38064,5798.56931
+4,IMPS,,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,1412.1409,13407.74008
+4,IMPS,,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,1390.430786,13455.86746
+4,IMPS,,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,1431.77177,14073.1252
+4,IMPS,,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,1419.381274,14924.73742
+4,IMPS,,system,Financial,F.Y-2022-23,Year,FY2022-23,,,5653.72473,55861.47017
+4,IMPS,,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,1451.609084,15279.07118
+4,IMPS,,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,1451.774536,15340.96181
+4,IMPS,,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,1464.056086,16433.66255
+4,IMPS,,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,1624.06458,17691.07532
+4,IMPS,,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,1624.813821,17762.3964
+4,IMPS,,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,1373.557414,17362.97174
+4,IMPS,,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,1315.903284,17892.58267
+4,IMPS,,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,1310.690666,18373.14656
+4,IMPS,,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,1361.016789,18688.89675
+4,IMPS,,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,1353.830544,18258.07001
+4,IMPS,,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,1152.454729,19195.92359
+4,IMPS,,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,1075.80216,20556.39549
+4,IMPS,,system,Financial,Apr-26,Month,,,01-04-2026,362.486443,7009.091703
+4,IMPS,,system,Financial,May-26,Month,,,01-05-2026,358.09821,6957.013262
+4,IMPS,,system,Financial,Jun-26,Month,,,01-06-2026,353.916506,6765.429926
+4,IMPS,,system,Financial,Jul-26,Month,,,01-07-2026,364.338847,7117.043479
+4,IMPS,,system,Financial,Aug-26,Month,,,01-08-2026,359.942584,7037.240043
+5,RuPay Card usage at (POS),,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,236.804551,431.590189
+5,RuPay Card usage at (POS),,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,219.541625,399.840395
+5,RuPay Card usage at (POS),,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,211.714655,416.324068
+5,RuPay Card usage at (POS),,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,192.130956,384.97854
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2022-23,Year,FY2022-23,,,860.191787,1632.733192
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,186.610787,395.070096
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,175.936996,372.508015
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,171.153548,400.891086
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,160.985256,383.145015
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,160.018077,405.766327
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,167.171629,399.108006
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,180.580138,431.259003
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,179.577167,408.563913
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,183.475663,412.538527
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,193.416164,400.247377
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,196.345754,440.547892
+5,RuPay Card usage at (POS),,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,195.984261,428.233195
+5,RuPay Card usage at (POS),,system,Financial,Apr-26,Month,,,01-04-2026,67.6419,147.059555
+5,RuPay Card usage at (POS),,system,Financial,May-26,Month,,,01-05-2026,69.179107,143.113705
+5,RuPay Card usage at (POS),,system,Financial,Jun-26,Month,,,01-06-2026,69.673838,140.127806
+5,RuPay Card usage at (POS),,system,Financial,Jul-26,Month,,,01-07-2026,74.184848,143.410995
+5,RuPay Card usage at (POS),,system,Financial,Aug-26,Month,,,01-08-2026,78.89,147.62
+6,RuPay Card usage at (eCom),,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,121.269135,196.330912
+6,RuPay Card usage at (eCom),,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,104.987783,213.954036
+6,RuPay Card usage at (eCom),,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,93.930481,203.837708
+6,RuPay Card usage at (eCom),,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,82.636995,198.996341
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2022-23,Year,FY2022-23,,,402.824394,813.118996
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,72.855615,187.051566
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,68.420925,202.991912
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,66.350849,243.837659
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,65.441451,263.654664
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,62.812966,276.699698
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,64.923203,331.763687
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,64.03639,369.409104
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,59.459083,359.542012
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,58.197506,360.35476
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,64.519556,428.755476
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,63.484204,406.761114
+6,RuPay Card usage at (eCom),,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,63.347204,411.970756
+6,RuPay Card usage at (eCom),,system,Financial,Apr-26,Month,,,01-04-2026,21.464967,135.942485
+6,RuPay Card usage at (eCom),,system,Financial,May-26,Month,,,01-05-2026,22.650576,144.823122
+6,RuPay Card usage at (eCom),,system,Financial,Jun-26,Month,,,01-06-2026,21.812879,136.255776
+6,RuPay Card usage at (eCom),,system,Financial,Jul-26,Month,,,01-07-2026,23.211073,147.569447
+6,RuPay Card usage at (eCom),,system,Financial,Aug-26,Month,,,01-08-2026,21.44,118.63
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,330.286969,913.30582
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,318.793321,840.508824
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,308.543608,831.425257
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,300.576223,832.393899
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2022-23,Year,FY2022-23,,,1258.200121,3417.633801
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,297.39037,842.12534
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,317.245313,829.555858
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,304.932221,807.752556
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,277.48247,730.599546
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,284.133916,737.109678
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,296.240541,730.374455
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,311.616738,803.564068
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,301.396086,789.745303
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,297.136215,819.374916
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,337.243745,862.973655
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,314.940986,840.907973
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,299.263397,836.064178
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,Apr-26,Month,,,01-04-2026,93.7675,276.326192
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,May-26,Month,,,01-05-2026,88.420414,252.387963
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,Jun-26,Month,,,01-06-2026,97.31,260.47
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,Jul-26,Month,,,01-07-2026,100.265439,275.307132
+7,AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),,system,Financial,Aug-26,Month,,,01-08-2026,103.94,260.3
+7.a,Cash Deposit,7,sub2,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0.163219,0.562707
+7.a,Cash Deposit,7,sub2,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0.174209,0.568061
+7.a,Cash Deposit,7,sub2,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0.142886,0.494839
+7.a,Cash Deposit,7,sub2,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,0.161038,0.552203
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2022-23,Year,FY2022-23,,,0.641352,2.17781
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,0.16662,0.577164
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,0.337129,1.275637
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,0.462997,1.787951
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,0.538854,2.16341
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,0.686569,2.764333
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,1.226781,4.562035
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,1.770523,7.035732
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,2.299571,9.232957
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,2.502583,10.570614
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,3.001653,12.396632
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,3.21787,13.659593
+7.a,Cash Deposit,7,sub2,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,3.718845,16.175658
+7.a,Cash Deposit,7,sub2,Financial,Apr-26,Month,,,01-04-2026,1.23446,5.522323
+7.a,Cash Deposit,7,sub2,Financial,May-26,Month,,,01-05-2026,1.201742,5.274594
+7.a,Cash Deposit,7,sub2,Financial,Jun-26,Month,,,01-06-2026,1.24,5.44
+7.a,Cash Deposit,7,sub2,Financial,Jul-26,Month,,,01-07-2026,1.301927,5.708293
+7.a,Cash Deposit,7,sub2,Financial,Aug-26,Month,,,01-08-2026,1.29,5.5
+7.b,Cash Withdrawal,7,sub2,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,322.502304,889.689257
+7.b,Cash Withdrawal,7,sub2,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,312.916176,822.403373
+7.b,Cash Withdrawal,7,sub2,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,303.536774,814.872691
+7.b,Cash Withdrawal,7,sub2,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,296.554573,817.012198
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2022-23,Year,FY2022-23,,,1235.509827,3343.97752
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,292.424374,824.467074
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,312.572861,814.496865
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,299.56137,789.423933
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,271.147844,711.973282
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,277.262615,717.324004
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,289.232656,708.220344
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,303.655978,776.565704
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,293.899464,764.115638
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,289.016653,789.760378
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,327.742559,830.867268
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,305.936969,808.195579
+7.b,Cash Withdrawal,7,sub2,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,289.938392,798.614016
+7.b,Cash Withdrawal,7,sub2,Financial,Apr-26,Month,,,01-04-2026,90.380973,262.139835
+7.b,Cash Withdrawal,7,sub2,Financial,May-26,Month,,,01-05-2026,84.465719,237.293269
+7.b,Cash Withdrawal,7,sub2,Financial,Jun-26,Month,,,01-06-2026,92.82,244.11
+7.b,Cash Withdrawal,7,sub2,Financial,Jul-26,Month,,,01-07-2026,96.498835,261.698317
+7.b,Cash Withdrawal,7,sub2,Financial,Aug-26,Month,,,01-08-2026,99.95,247.47
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,7.621446,23.053857
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,5.702936,17.53739
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,4.863948,16.057727
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,3.860612,14.829498
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2022-23,Year,FY2022-23,,,22.048942,71.478471
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,4.799376,17.081102
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,4.335323,13.783356
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,4.907854,16.540672
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,5.805772,16.452853
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,6.184732,17.02134
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,5.791104,17.582075
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,6.190237,19.962632
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,5.197051,16.396708
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,5.596979,19.053924
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,6.499533,19.709755
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,5.786147,19.052801
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,5.60616,21.274504
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,Apr-26,Month,,,01-04-2026,2.152067,8.664035
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,May-26,Month,,,01-05-2026,2.752953,9.820101
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,Jun-26,Month,,,01-06-2026,3.25,10.92
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,Jul-26,Month,,,01-07-2026,2.464677,7.900522
+7.c,"Others - Funds Transfer, Bhim Aadhaar Pay",7,sub2,Financial,Aug-26,Month,,,01-08-2026,2.7,7.33
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,238.312139,403.021615
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,262.315357,487.531202
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,288.411949,499.155146
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,307.90183,516.357813
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2022-23,Year,FY2022-23,,,1096.941275,1906.065776
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,306.837454,586.031873
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,323.408035,709.122271
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,367.08,837.91
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,389.83,936.27
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,456.81372,1233.446648
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,627.35,2388.96
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,715.87,3136.52
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,740.65,3377.57
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,750.36,3572.92
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,771.77,3832.942621
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,787.148587,4061.13
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,790.876659,4040.626966
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,Apr-26,Month,,,01-04-2026,258.14,1312.99
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,May-26,Month,,,01-05-2026,270.750586,1466.273468
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,Jun-26,Month,,,01-06-2026,263.143864,1422.648391
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,Jul-26,Month,,,01-07-2026,270.719862,1497.951515
+8,BBPS (Bill Payment passing through BBPCU),,system,Financial,Aug-26,Month,,,01-08-2026,273.17,1472.54
+9,UPI - Unified Payments Interface,,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,17401.00298,30392.08672
+9,UPI - Unified Payments Interface,,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,19648.82836,32522.22542
+9,UPI - Unified Payments Interface,,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,22444.35938,36842.30897
+9,UPI - Unified Payments Interface,,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,24256.94518,39450.16257
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2022-23,Year,FY2022-23,,,83751.1359,139206.7837
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,27648.38664,43716.17316
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,31106.30742,46893.14938
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,34664.30193,52784.58383
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,37745.69842,56473.06525
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,41224.97478,60164.82749
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,44440.34633,61890.22673
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,48796.99962,68297.08763
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,51403.70317,70217.40418
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,54965.88585,73131.53698
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,59109.68689,74837.07533
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,62802.56445,81561.36047
+9,UPI - Unified Payments Interface,,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,64738.74075,84702.5257
+9,UPI - Unified Payments Interface,,system,Financial,Apr-26,Month,,,01-04-2026,22346.79625,29029.88052
+9,UPI - Unified Payments Interface,,system,Financial,May-26,Month,,,01-05-2026,23201.92762,29904.2421
+9,UPI - Unified Payments Interface,,system,Financial,Jun-26,Month,,,01-06-2026,22716.06828,28921.38668
+9,UPI - Unified Payments Interface,,system,Financial,Jul-26,Month,,,01-07-2026,23658.34957,29878.80494
+9,UPI - Unified Payments Interface,,system,Financial,Aug-26,Month,,,01-08-2026,24508.95654,29823.55946
+9.1,BHIM,9,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,74.573298,254.035051
+9.1,BHIM,9,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,74.165879,239.414776
+9.1,BHIM,9,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,75.498081,250.131659
+9.1,BHIM,9,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,71.373805,227.665351
+9.1,BHIM,9,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,295.611063,971.246837
+9.1,BHIM,9,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,69.283583,217.971461
+9.1,BHIM,9,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,72.910148,239.225501
+9.1,BHIM,9,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,72.783075,244.62419
+9.1,BHIM,9,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,115.651867,261.094592
+9.1,BHIM,9,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,76.627123,8476.877097
+9.1,BHIM,9,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,84.234878,261.175163
+9.1,BHIM,9,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,96.556536,281.947826
+9.1,BHIM,9,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,133.427521,281.918192
+9.1,BHIM,9,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,209.851946,344.192257
+9.1,BHIM,9,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,322.938542,472.903429
+9.1,BHIM,9,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,448.019193,597.066153
+9.1,BHIM,9,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,577.586467,693.896739
+9.1,BHIM,9,sub,Financial,Apr-26,Month,,,01-04-2026,215.518702,253.16988
+9.1,BHIM,9,sub,Financial,May-26,Month,,,01-05-2026,233.451301,261.474474
+9.1,BHIM,9,sub,Financial,Jun-26,Month,,,01-06-2026,230.12559,25744.20275
+9.1,BHIM,9,sub,Financial,Jul-26,Month,,,01-07-2026,250.294231,287.695286
+9.1,BHIM,9,sub,Financial,Aug-26,Month,,,01-08-2026,260.505002,289.277433
+9.2,USSD 2.0,9,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0.284314,0.384822
+9.2,USSD 2.0,9,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0.471649,0.51609
+9.2,USSD 2.0,9,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0.496796,0.548478
+9.2,USSD 2.0,9,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,0.480739,0.54496
+9.2,USSD 2.0,9,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,1.733498,1.99435
+9.2,USSD 2.0,9,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,0.556955,0.698888
+9.2,USSD 2.0,9,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,0.789154,1.207505
+9.2,USSD 2.0,9,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,0.738153,1.008637
+9.2,USSD 2.0,9,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,0.534263,0.60742
+9.2,USSD 2.0,9,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,0.454325,0.493186
+9.2,USSD 2.0,9,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,0.414877,0.437975
+9.2,USSD 2.0,9,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,0.476751,0.495716
+9.2,USSD 2.0,9,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,0.378424,0.403098
+9.2,USSD 2.0,9,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,0.179585,0.191749
+9.2,USSD 2.0,9,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,0.239429,0.249201
+9.2,USSD 2.0,9,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,0.221985,0.245082
+9.2,USSD 2.0,9,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,0.346924,0.366925
+9.2,USSD 2.0,9,sub,Financial,Apr-26,Month,,,01-04-2026,0.115029,0.118953
+9.2,USSD 2.0,9,sub,Financial,May-26,Month,,,01-05-2026,0.128146,0.127771
+9.2,USSD 2.0,9,sub,Financial,Jun-26,Month,,,01-06-2026,0.127967,0.127374
+9.2,USSD 2.0,9,sub,Financial,Jul-26,Month,,,01-07-2026,0.135634,0.128763
+9.2,USSD 2.0,9,sub,Financial,Aug-26,Month,,,01-08-2026,0.074095,0.077743
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,17326.14536,30137.66685
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,19574.19083,32282.29455
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,22368.3645,36591.62884
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,24185.09064,39221.95226
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2022-23,Year,FY2022-23,,,83453.79134,138233.5425
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,27578.5461,43497.50281
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,31032.60812,46652.71637
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,34590.7807,52538.951
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,37629.51229,56211.36324
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,41147.89333,51687.4572
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,44355.69658,61628.61359
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,48699.96634,68118.68271
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,51269.89723,69935.08289
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,54755.85432,72787.15298
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,58786.50892,74363.9227
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,62354.32328,80964.04924
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,64160.80736,84008.26204
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,Apr-26,Month,,,01-04-2026,22131.16252,28776.59169
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,May-26,Month,,,01-05-2026,22968.34818,29642.63986
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,Jun-26,Month,,,01-06-2026,22485.81472,3177.056561
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,Jul-26,Month,,,01-07-2026,23407.91971,29590.98089
+9.3,UPI excluding BHIM & USSD,9,sub,Financial,Aug-26,Month,,,01-08-2026,24248.37744,29534.20428
+10,USSD 1.0,,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0,0
+10,USSD 1.0,,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0,0
+10,USSD 1.0,,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0,0
+10,USSD 1.0,,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2022-23,Year,FY2022-23,,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,0,
+10,USSD 1.0,,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,0,0
+10,USSD 1.0,,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,0,0
+11,NETC,,system,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,829.287309,128.90913
+11,NETC,,system,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,796.269588,126.523229
+11,NETC,,system,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,876.615524,140.371905
+11,NETC,,system,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,895.526198,145.640203
+11,NETC,,system,Financial,F.Y-2022-23,Year,FY2022-23,,,3397.698619,541.444467
+11,NETC,,system,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,883.729819,145.858046
+11,NETC,,system,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,902.008805,152.45719
+11,NETC,,system,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,988.448871,167.026746
+11,NETC,,system,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,993.53211,170.807597
+11,NETC,,system,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,1009.873209,172.798897
+11,NETC,,system,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,970.130863,168.085413
+11,NETC,,system,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,1085.788632,188.273756
+11,NETC,,system,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,1143.33,200.15
+11,NETC,,system,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,1173.298363,206.819408
+11,NETC,,system,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,1115.012942,204.684812
+11,NETC,,system,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,1269.06026,219.95336
+11,NETC,,system,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,1287.11072,221.487469
+11,NETC,,system,Financial,Apr-26,Month,,,01-04-2026,433.700902,73.225168
+11,NETC,,system,Financial,May-26,Month,,,01-05-2026,459.575254,76.275506
+11,NETC,,system,Financial,Jun-26,Month,,,01-06-2026,446.509982,75.216962
+11,NETC,,system,Financial,Jul-26,Month,,,01-07-2026,428.733191,74.379226
+11,NETC,,system,Financial,Aug-26,Month,,,01-08-2026,437.731473,75.928998
+TOTAL_A,Total Financial Txn (A),,total,Financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,22989.82864,75382.91744
+TOTAL_A,Total Financial Txn (A),,total,Financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,25151.29425,76343.63701
+TOTAL_A,Total Financial Txn (A),,total,Financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,28038.68392,82907.07413
+TOTAL_A,Total Financial Txn (A),,total,Financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,30026.23224,87733.38677
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2022-23,Year,FY2022-23,,,106206.039,322367.0154
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,33226.38963,91869.44049
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,36986.88309,94436.48395
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,40639.9947,102491.8065
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,44048.63387,109778.1719
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,47470.24115,112929.0455
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,50703.6787,114604.7702
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,55338.93938,124295.3977
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,58013.64354,128028.5497
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,61453.6428,130812.3919
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,65838.12184,131382.0953
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,69388.69423,141847.867
+TOTAL_A,Total Financial Txn (A),,total,Financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,71191.01898,148125.5336
+TOTAL_A,Total Financial Txn (A),,total,Financial,Apr-26,Month,,,01-04-2026,24408.82532,50637.10265
+TOTAL_A,Total Financial Txn (A),,total,Financial,May-26,Month,,,01-05-2026,25238.98865,50747.18243
+TOTAL_A,Total Financial Txn (A),,total,Financial,Jun-26,Month,,,01-06-2026,24883.30698,49849.10547
+TOTAL_A,Total Financial Txn (A),,total,Financial,Jul-26,Month,,,01-07-2026,25792.99986,51628.55254
+TOTAL_A,Total Financial Txn (A),,total,Financial,Aug-26,Month,,,01-08-2026,26716.77835,51182.17826
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,194.336012,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,187.890591,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,195.491058,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,187.292236,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2022-23,Year,FY2022-23,,,765.009897,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,188.494569,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,187.984154,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,197.181443,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,190.186703,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,185.315664,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,173.344558,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,167.162723,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,154.51,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,144.14886,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,142.045638,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,145.787968,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,138.84,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,Apr-26,Month,,,01-04-2026,44.28,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,May-26,Month,,,01-05-2026,45.09,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,Jun-26,Month,,,01-06-2026,42.699882,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,Jul-26,Month,,,01-07-2026,42.84,
+12,"NFS Txn over ATM (e.g. Balance inquiery, Pin change, Mini Statement, etc.)",,system,Non-financial,Aug-26,Month,,,01-08-2026,44.3,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,348.122674,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,332.197888,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,302.22607,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,302.915064,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2022-23,Year,FY2022-23,,,1285.461696,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,303.71394,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,341.544409,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,336.487845,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,299.630465,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,287.921666,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,300.083294,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,312.211306,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,308.054827,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,296.323332,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,342.598241,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,344.712341,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,304.631286,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,Apr-26,Month,,,01-04-2026,90.304684,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,May-26,Month,,,01-05-2026,90.586846,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,Jun-26,Month,,,01-06-2026,104.36,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,Jul-26,Month,,,01-07-2026,109.441524,
+13,AEPS (Inter Bank) Txn over Micro ATM (e.g. Balance inquiry/ Mini statement etc.),,system,Non-financial,Aug-26,Month,,,01-08-2026,111.34,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,546.399418,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,556.308933,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,595.360314,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,617.716857,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2022-23,Year,FY2022-23,,,2315.785522,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,669.099805,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,780.30358,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,779.281929,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,825.729489,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,846.51884,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,936.249424,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,955.693631,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,969.270862,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,934.64159,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,985.803546,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,903.718579,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,920.159485,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,Apr-26,Month,,,01-04-2026,294.283212,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,May-26,Month,,,01-05-2026,297.800857,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,Jun-26,Month,,,01-06-2026,322.02,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,Jul-26,Month,,,01-07-2026,334.280032,
+14,AEPS (Intra Bank) UIDAI Authentication over Micro ATM,,system,Non-financial,Aug-26,Month,,,01-08-2026,325.72,
+15,eKYC Verification (Successful Txn),,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,69.835093,
+15,eKYC Verification (Successful Txn),,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,86.967733,
+15,eKYC Verification (Successful Txn),,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,86.797157,
+15,eKYC Verification (Successful Txn),,system,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,96.844405,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2022-23,Year,FY2022-23,,,340.444388,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,100.704858,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,126.924549,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,118.577173,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,121.448672,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,107.327961,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,123.730323,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,112.241133,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,117.159865,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,113.724253,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,149.507458,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,157.744611,
+15,eKYC Verification (Successful Txn),,system,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,158.72505,
+15,eKYC Verification (Successful Txn),,system,Non-financial,Apr-26,Month,,,01-04-2026,50.777543,
+15,eKYC Verification (Successful Txn),,system,Non-financial,May-26,Month,,,01-05-2026,55.579376,
+15,eKYC Verification (Successful Txn),,system,Non-financial,Jun-26,Month,,,01-06-2026,59.84,
+15,eKYC Verification (Successful Txn),,system,Non-financial,Jul-26,Month,,,01-07-2026,64.851625,
+15,eKYC Verification (Successful Txn),,system,Non-financial,Aug-26,Month,,,01-08-2026,56.29,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,12.746205,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,14.425978,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,14.29914,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,15.882859,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2022-23,Year,FY2022-23,,,57.354182,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,15.464665,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,21.628752,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,25.279737,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,26.75621,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,24.75597,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,32.86906,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,35.310288,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,37.780667,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,44.766081,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,55.756078,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,38.960434,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,42.801985,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,Apr-26,Month,,,01-04-2026,14.683099,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,May-26,Month,,,01-05-2026,16.05199,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,Jun-26,Month,,,01-06-2026,25.41,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,Jul-26,Month,,,01-07-2026,34.024131,
+16,Demographic Queries(Authenticated UID),,system,Non-financial,Aug-26,Month,,,01-08-2026,22.91,
+17,AEPS Tokenization,,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,31.214191,
+17,AEPS Tokenization,,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,13.76488,
+17,AEPS Tokenization,,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,18.519702,
+17,AEPS Tokenization,,system,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,13.446107,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2022-23,Year,FY2022-23,,,76.94488,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,12.06288,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,16.163595,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,20.381377,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,20.33227,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,17.334209,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,17.22768,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,23.420626,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,30.157681,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,38.273793,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,67.19309,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,159.011319,
+17,AEPS Tokenization,,system,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,28.733299,
+17,AEPS Tokenization,,system,Non-financial,Apr-26,Month,,,01-04-2026,7.045122,
+17,AEPS Tokenization,,system,Non-financial,May-26,Month,,,01-05-2026,5.135637,
+17,AEPS Tokenization,,system,Non-financial,Jun-26,Month,,,01-06-2026,7.53,
+17,AEPS Tokenization,,system,Non-financial,Jul-26,Month,,,01-07-2026,24.999662,
+17,AEPS Tokenization,,system,Non-financial,Aug-26,Month,,,01-08-2026,5.98,
+18,BBPS (Bill Fetch),,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,1367.39056,
+18,BBPS (Bill Fetch),,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,1555.775234,
+18,BBPS (Bill Fetch),,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,1630.905386,
+18,BBPS (Bill Fetch),,system,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,1547.534496,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2022-23,Year,FY2022-23,,,6101.605676,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,1735.525411,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,2008.040955,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,2596.6,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,2719.36,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,3166.211425,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,3751.18,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,4063.52,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,4076.57,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,4459.85,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,4661.77,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,4383.26,
+18,BBPS (Bill Fetch),,system,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,4327.103473,
+18,BBPS (Bill Fetch),,system,Non-financial,Apr-26,Month,,,01-04-2026,1567.15,
+18,BBPS (Bill Fetch),,system,Non-financial,May-26,Month,,,01-05-2026,1537.99,
+18,BBPS (Bill Fetch),,system,Non-financial,Jun-26,Month,,,01-06-2026,1567.378046,
+18,BBPS (Bill Fetch),,system,Non-financial,Jul-26,Month,,,01-07-2026,1612.735187,
+18,BBPS (Bill Fetch),,system,Non-financial,Aug-26,Month,,,01-08-2026,1545.36,
+26,QSAM,,system,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,0,
+26,QSAM,,system,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,0,
+26,QSAM,,system,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,0,
+26,QSAM,,system,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,0,
+26,QSAM,,system,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,0,
+26,QSAM,,system,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,0,
+26,QSAM,,system,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,0,
+26,QSAM,,system,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,0,
+26,QSAM,,system,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,0,
+26,QSAM,,system,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,0,
+26,QSAM,,system,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,0,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,FY22-23 Q1,Quarter,FY2022-23,Q1,,2570.044153,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,FY22-23 Q2,Quarter,FY2022-23,Q2,,2747.331237,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,FY22-23 Q3,Quarter,FY2022-23,Q3,,2843.598827,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,FY22-23 Q4,Quarter,FY2022-23,Q4,,2781.632024,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2022-23,Year,FY2022-23,,,10942.60624,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,3025.066128,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,3482.589994,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,4073.789504,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,4203.443809,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,4635.385735,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,5334.684339,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,5669.559707,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,5693.503902,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,6031.727909,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,6404.674051,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,6133.195252,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,5920.994578,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,Apr-26,Month,,,01-04-2026,2068.52366,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,May-26,Month,,,01-05-2026,2048.234706,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,Jun-26,Month,,,01-06-2026,2129.237928,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,Jul-26,Month,,,01-07-2026,2223.172161,
+TOTAL_B,Total Non Financial Txn (B),,total,Non-financial,Aug-26,Month,,,01-08-2026,2111.9,
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,FY22-23 Q1,Quarter,FY2022-23,Q1,,25559.87279,75382.91744
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,FY22-23 Q2,Quarter,FY2022-23,Q2,,27898.62548,76343.63701
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,FY22-23 Q3,Quarter,FY2022-23,Q3,,30882.28275,82907.07413
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,FY22-23 Q4,Quarter,FY2022-23,Q4,,32807.86427,87733.38677
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2022-23,Year,FY2022-23,,,117148.6453,322367.0154
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2023-24 Q1,Quarter,FY2023-24,Q1,,36251.45576,91869.44049
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2023-24 Q2,Quarter,FY2023-24,Q2,,40469.47308,94436.48395
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2023-24 Q3,Quarter,FY2023-24,Q3,,44713.78421,102491.8065
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2023-24 Q4,Quarter,FY2023-24,Q4,,48252.07768,109778.1719
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2024-25 Q1,Quarter,FY2024-25,Q1,,52105.62688,112929.0455
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2024-25 Q2,Quarter,FY2024-25,Q2,,56038.36304,114604.7702
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2024-25 Q3,Quarter,FY2024-25,Q3,,61008.49908,124295.3977
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2024-25 Q4,Quarter,FY2024-25,Q4,,63707.14744,128028.5497
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2025-26 Q1,Quarter,FY2025-26,Q1,,67485.3707,130812.3919
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2025-26 Q2,Quarter,FY2025-26,Q2,,72242.79589,131382.0953
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2025-26 Q3,Quarter,FY2025-26,Q3,,75521.88948,141847.867
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,F.Y-2025-26 Q4,Quarter,FY2025-26,Q4,,77112.01356,148125.5336
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,Apr-26,Month,,,01-04-2026,26477.34898,50637.10265
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,May-26,Month,,,01-05-2026,27287.22336,50747.18243
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,Jun-26,Month,,,01-06-2026,27012.54491,49849.10547
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,Jul-26,Month,,,01-07-2026,28016.17202,51628.55254
+TOTAL_A+B,Total Financial + Non Financial (A+B),,total,All,Aug-26,Month,,,01-08-2026,28828.67835,51182.17826
