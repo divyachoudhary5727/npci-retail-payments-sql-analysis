@@ -1,0 +1,11 @@
+system_name,starting_volume_mn,latest_volume_mn,volume_change_pct,trend
+IMPS,1419.38,1075.8,-24.21,Declined
+RuPay Card usage at (eCom),82.64,63.35,-23.34,Declined
+CTS Cheque Clearing (Processed Volume),176.95,138.11,-21.95,Declined
+NFS - National Financial Switch,988.44,779.03,-21.19,Declined
+AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit),300.58,299.26,-0.44,Flat
+RuPay Card usage at (POS),192.13,195.98,2.01,Flat
+NACH- National Automated Clearing House,1405.74,1822.75,29.66,Grew
+NETC,895.53,1287.11,43.73,Grew
+BBPS (Bill Payment passing through BBPCU),307.9,790.88,156.86,Grew
+UPI - Unified Payments Interface,24256.95,64738.74,166.89,Grew

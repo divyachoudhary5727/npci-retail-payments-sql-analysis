@@ -1,0 +1,12 @@
+system_name,Total_volume_mn,Total_value_bn,volume_share_pct,value_share_pct
+"UPI - Unified Payments Interface",642398.73,913875.8,86.75,52.13
+"CTS Cheque Clearing (Processed Volume)",2539.33,286416.98,0.34,16.34
+IMPS,22213.3,268696.62,3,15.33
+"NACH- National Automated Clearing House",25243.58,163156,3.41,9.31
+"NFS - National Financial Switch",14681.68,63229.5,1.98,3.61
+"BBPS (Bill Payment passing through BBPCU)",8124.94,30619.52,1.1,1.75
+"AEPS (Inter Bank) Txn over Micro ATM (e.g. Cash withdrawal/ Cash Deposit)",4897.22,13047.78,0.66,0.74
+"RuPay Card usage at (POS)",3011.45,6510.61,0.41,0.37
+"RuPay Card usage at (eCom)",1176.67,4655.91,0.16,0.27
+NETC,16219.02,2759.85,2.19,0.16
+"USSD 1.0",0,0,0,0
